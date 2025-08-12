@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lasertag Kalender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="default">
+  <header>
+    <h1>Lasertag Verfügbarkeit</h1>
+    <div class="controls">
+      <button id="today-btn">Heute</button>
+      <select id="theme-select">
+        <option value="default">Standard</option>
+        <option value="dark">Dunkel</option>
+        <option value="light">Hell</option>
+        <option value="fun">Spaß</option>
+      </select>
+    </div>
+    <div id="last-updated"></div>
+  </header>
+  
+  <main id="calendar-container">
+    <!-- Wochen werden hier dynamisch eingefügt -->
+  </main>
+
+  <div id="loading">Lade weitere Daten...</div>
+  <div id="end-message"></div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
